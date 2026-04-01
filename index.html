@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Citraa | Timeless Furniture · Modern Living · Bengaluru</title>
+<link rel="stylesheet" href="styles.css"/>
+<style>
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 7rem 2rem 4rem;
+  position: relative;
+  z-index: 1;
+  background:
+    radial-gradient(ellipse 70% 55% at 15% 25%, rgba(160,180,120,0.12) 0%, transparent 55%),
+    radial-gradient(ellipse 55% 45% at 85% 65%, rgba(140,160,100,0.09) 0%, transparent 50%),
+    radial-gradient(ellipse 45% 40% at 65% 5%, rgba(200,210,170,0.08) 0%, transparent 48%),
+    #ffffff;
+}
+
+.hero-headline {
+  font-family: 'Instrument Serif', serif;
+  font-size: clamp(3.5rem, 7vw, 8rem);
+  font-weight: 400;
+  line-height: 1.0;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.05em;
+  margin-bottom: 0;
+  margin-top: 50px;
+}
+
+.headline-row {
+  display: flex;
+  align-items: center;
+  gap: 0.25em;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.muted { color: #b5b0aa; }
+
+.hero-sub {
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+  max-width: 460px;
+  line-height: 1.75;
+}
+
+.hero-actions {
+  margin-top: 2.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.trusted {
+  font-size: 0.7rem;
+  color: #bbb;
+}
+
+.features {
+  padding: 8rem 3rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+  margin-top: 3rem;
+}
+
+.feature-card {
+  background: var(--surface);
+  padding: 2.5rem;
+  transition: background 0.3s;
+}
+.feature-card:hover { background: #f0ede8; }
+
+.feature-num {
+  font-size: 0.6rem;
+  letter-spacing: 0.2em;
+  color: var(--muted);
+  margin-bottom: 1.25rem;
+}
+
+.feature-title {
+  font-family: 'Instrument Serif', serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+  margin-bottom: 0.75rem;
+  line-height: 1.2;
+}
+
+.feature-desc {
+  font-size: 0.75rem;
+  line-height: 1.85;
+  color: var(--muted);
+}
+
+.imagee {
+  background: url("https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=1200&q=80");
+  background-size: cover;
+  background-position: center;
+  width: 140px;
+  height: 70px;
+  border-radius: 30px;
+  border: 3px solid #111;
+}
+
+/* Manufacturer trust strip */
+.trust-strip {
+  background: #f7f5f0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 3rem;
+  display: flex;
+  justify-content: center;
+  gap: 5rem;
+  flex-wrap: wrap;
+  position: relative;
+  z-index: 1;
+}
+.trust-item {
+  text-align: center;
+}
+.trust-num {
+  font-family: 'Instrument Serif', serif;
+  font-size: 2.5rem;
+  font-weight: 400;
+  color: var(--text);
+  line-height: 1;
+  margin-bottom: 0.4rem;
+}
+.trust-label {
+  font-size: 0.65rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.cta-strip {
+  padding: 6rem 3rem;
+  text-align: center;
+  border-top: 1px solid var(--border);
+  position: relative;
+  z-index: 1;
+}
+
+.cta-strip .display {
+  font-size: clamp(2rem, 5vw, 4rem);
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 768px) {
+  .features { padding: 5rem 1.5rem; }
+  .features-grid { grid-template-columns: 1fr; gap: 2px; }
+  .hero-actions { flex-direction: column; width: 100%; }
+  .btn { width: 100%; justify-content: center; }
+  .cta-strip { padding: 4rem 1.5rem; }
+  .trust-strip { gap: 2.5rem; padding: 2.5rem 1.5rem; }
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a class="nav-logo" href="index.html">Citraa</a>
+  <div class="nav-links">
+    <a href="lookbook.html">Our Collection</a>
+    <a href="onboarding.html" class="nav-cta">Get a Quote</a>
+  </div>
+</nav>
+
+<section class="hero section">
+  <div class="badge">
+    <span class="badge-dot"></span>
+    Furniture Manufacturer · Bengaluru · Custom Orders Welcome
+  </div>
+
+  <h1 class="hero-headline">
+    <div class="headline-row">
+      <span class="pill word">
+        <span class="pill-icon"></span>
+        We
+      </span>
+      <span class="word">Turn</span>
+    </div>
+    <div class="headline-row">
+      <span class="word muted">empty rooms</span>
+      <span class="word">into</span>
+      <span class="imagee word"></span>
+      <span class="word">your home.</span>
+    </div>
+  </h1>
+
+  <p class="hero-sub">
+    Timeless furniture, handcrafted for modern living. Citraa is a Bengaluru-based furniture manufacturer — built to order, built to last, built around how you live.
+  </p>
+
+  <div class="hero-actions">
+    <a href="lookbook.html" class="btn btn-dark">
+      See Our Collection
+      <span class="btn-divider"></span>
+      <div class="avatar-stack">
+        <div class="avatar av1">A</div>
+        <div class="avatar av2">B</div>
+        <div class="avatar av3">C</div>
+        <div class="avatar av4">D</div>
+      </div>
+    </a>
+    <a href="onboarding.html" class="btn btn-outline">Request Custom Order</a>
+  </div>
+
+  <p class="trusted" style="margin-top:1.5rem;">Handcrafted &nbsp;·&nbsp; Premium Quality &nbsp;·&nbsp; Custom Orders &nbsp;·&nbsp; Direct from Manufacturer</p>
+</section>
+
+<div class="trust-strip reveal">
+  <div class="trust-item">
+    <div class="trust-num">100%</div>
+    <div class="trust-label">Handcrafted</div>
+  </div>
+  <div class="trust-item">
+    <div class="trust-num">Direct</div>
+    <div class="trust-label">Manufacturer to You</div>
+  </div>
+  <div class="trust-item">
+    <div class="trust-num">Custom</div>
+    <div class="trust-label">Built to Your Specs</div>
+  </div>
+  <div class="trust-item">
+    <div class="trust-num">Bengaluru</div>
+    <div class="trust-label">Based & Delivered</div>
+  </div>
+</div>
+
+<section class="features section">
+  <div class="reveal">
+    <p class="section-label">Why Citraa</p>
+    <h2 class="display" style="font-size: clamp(2rem, 4vw, 3.5rem); max-width: 560px;">
+      Furniture that's<br/><em>timeless, handcrafted, yours</em>
+    </h2>
+  </div>
+
+  <div class="features-grid reveal">
+    <div class="feature-card">
+      <div class="feature-num">01</div>
+      <div class="feature-title">Direct from the Manufacturer</div>
+      <div class="feature-desc">No middlemen, no retail markups. Citraa is the manufacturer — which means you get premium quality furniture at a price that actually reflects what it's worth.</div>
+    </div>
+    <div class="feature-card">
+      <div class="feature-num">02</div>
+      <div class="feature-title">Handcrafted Elegance</div>
+      <div class="feature-desc">Every Citraa piece is handcrafted with attention to material, finish, and form. The kind of furniture that gets better over time — not disposable, not forgettable.</div>
+    </div>
+    <div class="feature-card">
+      <div class="feature-num">03</div>
+      <div class="feature-title">Built for Modern Living</div>
+      <div class="feature-desc">Timeless design that fits modern homes — clean lines, considered proportions, and pieces that work as well in a compact apartment as they do in a villa.</div>
+    </div>
+    <div class="feature-card">
+      <div class="feature-num">04</div>
+      <div class="feature-title">Custom Orders Welcome</div>
+      <div class="feature-desc">Have a specific size, finish, or design in mind? We build to order. DM us your requirements and Lokesh's team will work with you from design to delivery.</div>
+    </div>
+    <div class="feature-card">
+      <div class="feature-num">05</div>
+      <div class="feature-title">Premium Materials</div>
+      <div class="feature-desc">We don't cut corners on material quality. Every piece uses premium wood, hardware, and finish — because furniture is a long-term investment in your home.</div>
+    </div>
+    <div class="feature-card">
+      <div class="feature-num">06</div>
+      <div class="feature-title">Bengaluru, Delivered</div>
+      <div class="feature-desc">Based in Bengaluru and delivering across the city — fast turnarounds, careful handling, and a team that treats your home the way they'd treat their own.</div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-strip section reveal">
+  <h2 class="display">Ready to furnish your space the right way?</h2>
+  <a href="onboarding.html" class="btn btn-dark">Get a Custom Quote →</a>
+</section>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/gsap.min.js"></script>
+<script>
+gsap.from('.badge', {
+  opacity: 0, y: 20, filter: 'blur(8px)',
+  duration: 1.5, delay: 2.5, ease: 'power2.out'
+})
+gsap.from('.word', {
+  opacity: 0, y: 20, filter: 'blur(10px)',
+  duration: 1.5, stagger: 0.2, delay: 0.5, ease: 'expo.out'
+})
+gsap.from('.hero-sub', {
+  opacity: 0, y: -15, filter: 'blur(8px)',
+  duration: 0.7, delay: 2, ease: 'power2.out'
+})
+gsap.from('.hero-actions', {
+  opacity: 0, y: -35, filter: 'blur(6px)',
+  duration: 1.5, delay: 2.5, ease: 'power2.out'
+})
+gsap.from('.nav', {
+  opacity: 0, y: -35, filter: 'blur(6px)',
+  duration: 1.5, delay: 2.5, ease: 'power2.out'
+})
+gsap.from('.trusted', {
+  opacity: 0, duration: 1, delay: 3
+})
+</script>
+</body>
+</html>
